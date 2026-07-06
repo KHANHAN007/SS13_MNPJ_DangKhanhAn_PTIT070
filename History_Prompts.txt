@@ -1,0 +1,25 @@
+Prompt 01 - Bối cảnh: Bạn là IT Consultant & System Analyst. Hãy đề xuất 3 chủ đề hệ thống phù hợp bài kiểm tra AI-Assisted System Design, mỗi chủ đề có ít nhất 3 module và 3 actor. Đánh giá nhanh mức độ dễ mô hình hóa SRS.
+
+Prompt 02 - Chọn chủ đề Hệ thống Quản lý Chuỗi Phòng hát Karaoke (Karaoke Booking & POS). Hãy xác định phạm vi dự án, mục tiêu kinh doanh, giả định nghiệp vụ và các ràng buộc hệ thống.
+
+Prompt 03 - Với chủ đề đã chọn, hãy liệt kê actor chính/phụ, nhu cầu của từng actor, quyền truy cập và các tình huống sử dụng quan trọng.
+
+Prompt 04 - Hãy phân rã hệ thống thành các module cốt lõi. Mỗi module cần có chức năng, dữ liệu đầu vào/đầu ra, phụ thuộc module khác và rủi ro nghiệp vụ.
+
+Prompt 05 - Hãy tạo mục Software Requirements Specification theo chuẩn IEEE rút gọn: Introduction, Overall Description, Functional Requirements, Non-functional Requirements, Interfaces, Data Requirements, Security, Acceptance Criteria.
+
+Prompt 06 - Hãy viết danh sách yêu cầu chức năng dạng mã FR-xx cho Booking, POS, Customer/Loyalty, Inventory, Reporting/Admin. Mỗi yêu cầu có mô tả, actor, ưu tiên và tiêu chí chấp nhận.
+
+Prompt 07 - Hãy viết yêu cầu phi chức năng dạng NFR-xx, bao gồm hiệu năng, bảo mật, khả dụng, sao lưu, audit log, khả năng mở rộng, usability và tuân thủ dữ liệu cá nhân.
+
+Prompt 08 - Hãy tạo Mermaid context diagram cho hệ thống Karaoke Booking & POS, thể hiện Customer, Receptionist, Cashier, Branch Manager, Admin và các hệ thống ngoài như Payment Gateway, SMS/Email.
+
+Prompt 09 - Hãy tạo Mermaid component diagram thể hiện các service/module nội bộ: Web/Mobile UI, Booking Service, POS Service, Room Service, Inventory Service, Loyalty Service, Reporting Service, Auth Service và Database.
+
+Prompt 10 - Hãy tạo Mermaid ERD cho các thực thể Branch, Room, Booking, Customer, Invoice, InvoiceItem, MenuItem, InventoryItem, Payment, User, Role.
+
+Prompt 11 - Hãy tạo Mermaid sequence diagram cho luồng đặt phòng: khách đặt lịch, hệ thống kiểm tra phòng trống, lễ tân xác nhận, gửi thông báo, mở phiên hát và thanh toán.
+
+Prompt 12 - Hãy rà soát SRS như một giảng viên chấm bài: kiểm tra có đủ 3 module, 3 actor, yêu cầu rõ ràng, sơ đồ có thể render, và đề xuất chỉnh sửa để tài liệu đạt điểm cao.
+
+Prompt 13 - Hãy format lại toàn bộ nội dung thành tài liệu SRS tiếng Việt chuyên nghiệp, có bảng biểu, mã yêu cầu, chú thích hình, tiêu chí nghiệm thu và phụ lục prompt engineering.
